@@ -4,11 +4,15 @@ Rotate a vector until it lines up with its image. Then work out why it happens.
 
 Explore advanced math with 24 lessons, 48 exercises, an interactive eigenvector plot and a LaTeX notebook. Everything runs in your browser. No account or API key required.
 
-[Quick start](#quick-start) &nbsp; · &nbsp; [First steps](#first-steps) &nbsp; · &nbsp; [Development](#development) &nbsp; · &nbsp; [Report an issue](https://github.com/etensor/gambit-math-lab/issues)
+**[Download offline app](https://github.com/etensor/gambit-math-lab/releases/latest/download/gambit-math-lab.html)** &nbsp; · &nbsp; [Quick start](#quick-start) &nbsp; · &nbsp; [First steps](#first-steps) &nbsp; · &nbsp; [Development](#development) &nbsp; · &nbsp; [Report an issue](https://github.com/etensor/gambit-math-lab/issues)
 
 ![Eigenvalues and eigenvectors with the lesson navigator and rendered equations](docs/preview.png)
 
 ## Quick start
+
+Save [gambit-math-lab.html](https://github.com/etensor/gambit-math-lab/releases/latest/download/gambit-math-lab.html) and open the file in a desktop browser. No installation required. Export a JSON backup before moving or replacing it.
+
+### Run from source
 
 Use Node.js 24.15+ (24.x) or 26 and npm.
 
