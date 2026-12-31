@@ -280,7 +280,7 @@ kbd {
 .topic,
 .subtopic {
   width: 100%;
-  padding: 0.86rem 0.72rem;
+  padding: 0.7rem 0.72rem;
   justify-content: start;
   text-align: left;
   color: #3e4d65;
@@ -309,8 +309,21 @@ kbd {
   font-weight: 610;
 }
 .subtopic {
-  padding: 0.45rem 1rem 0.45rem 2.6rem;
   font-size: 0.875rem;
+  width: calc(100% - 2.1rem);
+  margin-left: 1.35rem;
+  border-left: 2px solid var(--line);
+  border-radius: 0;
+  padding: 0.4rem 0.7rem;
+  text-align: left;
+  justify-content: flex-start;
+  overflow-wrap: anywhere;
+  color: var(--muted);
+}
+.subtopic[aria-current='true'] {
+  color: var(--blue);
+  border-left-color: currentColor;
+  font-weight: 620;
 }
 .ring {
   width: 15px;
@@ -770,9 +783,7 @@ code {
     margin-bottom: 0.6rem;
     padding-left: 0;
   }
-  #topics {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
+
   .topic {
     padding: 0.7rem;
   }
